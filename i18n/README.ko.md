@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <strong>한국어</strong> |
@@ -185,7 +185,7 @@ ZSvirt는 가상화 리소스 관리, 관리 플레인, 확장 서비스 및 운
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt 아키텍처"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE, VMware vSphere, ZSvirt 비교
 
 ZSvirt는 프로젝트 유지 관리 방식, 의사 결정 방식 및 기여자 협업 방식을 정의하는 간결한 오픈 소스 거버넌스 모델에 따라 운영됩니다.
 
-[GOVERNANCE.md](GOVERNANCE.md) 문서는 프로젝트 역할, 메인테이너의 책임, 의사 결정 절차, 릴리스 관리 및 커뮤니티 협업을 알아보기 위한 출발점입니다.
+[GOVERNANCE.md](../GOVERNANCE.md) 문서는 프로젝트 역할, 메인테이너의 책임, 의사 결정 절차, 릴리스 관리 및 커뮤니티 협업을 알아보기 위한 출발점입니다.
 
 커뮤니티가 성장함에 따라 전담 메인테이너, 워킹 그룹 및 더욱 공식적인 프로젝트 절차를 포함하도록 거버넌스 모델이 발전할 수 있습니다.
 
@@ -270,17 +270,17 @@ ZSvirt는 프로젝트 유지 관리 방식, 의사 결정 방식 및 기여자 
 
 기여하기 전에 다음 문서를 읽어 주세요.
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## 보안
 
-취약점 신고를 위한 보안 절차는 [SECURITY.md](SECURITY.md)에 설명되어 있습니다.
+취약점 신고를 위한 보안 절차는 [SECURITY.md](../SECURITY.md)에 설명되어 있습니다.
 
 보안 취약점을 공개 GitHub Issues 또는 Discussions를 통해 신고하지 마세요.
 
 ## 라이선스
 
-ZSvirt는 [GNU General Public License v3.0](LICENSE)에 따라 라이선스가 부여됩니다.
+ZSvirt는 [GNU General Public License v3.0](../LICENSE)에 따라 라이선스가 부여됩니다.
 
 일부 리포지토리 또는 구성 요소에는 다른 라이선스가 적용되는 타사 오픈 소스 소프트웨어가 포함될 수 있습니다. 자세한 내용은 각 리포지토리의 `LICENSE`, `NOTICE` 및 관련 파일을 확인하세요.
 

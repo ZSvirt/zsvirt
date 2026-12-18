@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ L’architecture logicielle privilégie l’asynchronisme, l’absence d’état
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="Architecture ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE, VMware vSphere et ZSvirt
 
 ZSvirt suit un modèle de gouvernance open source léger qui définit la maintenance du projet, les décisions et la collaboration entre contributeurs.
 
-[GOVERNANCE.md](GOVERNANCE.md) présente les rôles du projet, les responsabilités des mainteneurs, les processus de décision, la gestion des versions et la collaboration communautaire.
+[GOVERNANCE.md](../GOVERNANCE.md) présente les rôles du projet, les responsabilités des mainteneurs, les processus de décision, la gestion des versions et la collaboration communautaire.
 
 Avec la croissance de la communauté, ce modèle pourra intégrer des mainteneurs dédiés, des groupes de travail et des processus plus formels.
 
@@ -270,17 +270,17 @@ Les contributeurs actifs pourront être mis à l’honneur dans les remerciement
 
 Avant de contribuer, veuillez lire :
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Sécurité
 
-La procédure de signalement des vulnérabilités est décrite dans [SECURITY.md](SECURITY.md).
+La procédure de signalement des vulnérabilités est décrite dans [SECURITY.md](../SECURITY.md).
 
 Ne signalez pas de vulnérabilités via des GitHub Issues ou Discussions publiques.
 
 ## Licence
 
-ZSvirt est distribué sous [GNU General Public License v3.0](LICENSE).
+ZSvirt est distribué sous [GNU General Public License v3.0](../LICENSE).
 
 Certains dépôts ou composants peuvent inclure des logiciels open source tiers sous d’autres licences. Consultez les fichiers `LICENSE`, `NOTICE` et associés dans chaque dépôt.
 

@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -188,7 +188,7 @@
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="بنية ZSvirt المعمارية"
     width="100%"
   >
@@ -261,7 +261,7 @@
 
 يخضع ZSvirt لنموذج حوكمة مفتوح المصدر وخفيف يحدّد كيفية صيانة المشروع واتخاذ القرارات وتعاون المساهمين.
 
-يُعد مستند [GOVERNANCE.md](GOVERNANCE.md) نقطة البداية للتعرّف على أدوار المشروع ومسؤوليات المشرفين وعمليات اتخاذ القرار وإدارة الإصدارات والتعاون المجتمعي.
+يُعد مستند [GOVERNANCE.md](../GOVERNANCE.md) نقطة البداية للتعرّف على أدوار المشروع ومسؤوليات المشرفين وعمليات اتخاذ القرار وإدارة الإصدارات والتعاون المجتمعي.
 
 مع نمو المجتمع، قد يتطور نموذج الحوكمة ليشمل مشرفين متفرغين ومجموعات عمل وعمليات مشروع أكثر رسمية.
 
@@ -275,17 +275,17 @@
 
 قبل المساهمة، يُرجى قراءة:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## الأمان
 
-توضّح [SECURITY.md](SECURITY.md) عملية الإبلاغ عن الثغرات الأمنية.
+توضّح [SECURITY.md](../SECURITY.md) عملية الإبلاغ عن الثغرات الأمنية.
 
 يُرجى عدم الإبلاغ عن الثغرات الأمنية عبر GitHub Issues أو Discussions العامة.
 
 ## الترخيص
 
-يُرخص ZSvirt بموجب [GNU General Public License v3.0](LICENSE).
+يُرخص ZSvirt بموجب [GNU General Public License v3.0](../LICENSE).
 
 قد تتضمن بعض المستودعات أو المكوّنات برامج مفتوحة المصدر تابعة لجهات خارجية وبموجب تراخيص مختلفة. يُرجى مراجعة ملفات `LICENSE` و`NOTICE` والملفات ذات الصلة في كل مستودع للحصول على التفاصيل.
 

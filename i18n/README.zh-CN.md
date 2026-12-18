@@ -168,10 +168,9 @@ ZVirt提供**3套全自动化的严密测试系统**，确保每个功能的代�
 * [网络模型 1：二层网络和三层网络](http://en.zstack.io/blog/network-l2.html)
 * [网络模型 2：云路由器网络服务提供商](http://en.zstack.io/blog/virtual-router.html)
 * [存储模型：主存储与镜像服务器](http://en.zstack.io/blog/storage.html)
-* [虚拟机迁移：场景、存储与常见误解](doc/zh-CN/vm-migration-scenarios.md)（与源码对照的说明）
-* [KVM 热迁移 TLS 证书管理系统设计](doc/migration-encryption.md)
-* [KVM 热迁移 TLS 加密框架方案（设计评审稿）](doc/zh-CN/kvm-live-migration-tls-framework-design.md)
-* [KVM 热迁移 TLS（QEMU 证书）规范与扩展](doc/zh-CN/kvm-live-migration-tls.md)
+* [虚拟机迁移管理：主机与数据存储迁移场景](https://docs.zsvirt.io/docs/user-guide/compute/vm/migration)
+* [虚拟机热迁移操作指南](https://docs.zsvirt.io/docs/user-guide/compute/vm/migration/change-host/hot-migration)
+* [零停机：四大虚拟化热迁移核心技术深度解析与最佳实践](https://zsvirt.io/zh/blog/zero-downtime-in-depth-analysis-of-4-virtualization-hot-migration-core-technologies-and-practices/)
 
 #### 测试
 

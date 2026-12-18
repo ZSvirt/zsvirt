@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ Die Softwarearchitektur legt Wert auf Asynchronität, Zustandslosigkeit, Erweite
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt Architektur"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE im Vergleich mit VMware vSphere und ZSvirt
 
 ZSvirt folgt einem schlanken Open-Source-Governance-Modell, das Wartung, Entscheidungsfindung und Zusammenarbeit der Mitwirkenden regelt.
 
-[GOVERNANCE.md](GOVERNANCE.md) beschreibt Projektrollen, Verantwortlichkeiten der Maintainer, Entscheidungsprozesse, Release-Verwaltung und Zusammenarbeit in der Community.
+[GOVERNANCE.md](../GOVERNANCE.md) beschreibt Projektrollen, Verantwortlichkeiten der Maintainer, Entscheidungsprozesse, Release-Verwaltung und Zusammenarbeit in der Community.
 
 Mit dem Wachstum der Community kann das Modell um zuständige Maintainer, Arbeitsgruppen und formellere Projektabläufe erweitert werden.
 
@@ -270,17 +270,17 @@ Aktive Mitwirkende können durch Danksagungen, Release Notes, Mitwirkendenlisten
 
 Bitte lesen Sie vor Ihrem Beitrag:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Sicherheit
 
-Das Verfahren zur Meldung von Sicherheitslücken ist in [SECURITY.md](SECURITY.md) beschrieben.
+Das Verfahren zur Meldung von Sicherheitslücken ist in [SECURITY.md](../SECURITY.md) beschrieben.
 
 Bitte melden Sie Sicherheitslücken nicht über öffentliche GitHub Issues oder Discussions.
 
 ## Lizenz
 
-ZSvirt steht unter der [GNU General Public License v3.0](LICENSE).
+ZSvirt steht unter der [GNU General Public License v3.0](../LICENSE).
 
 Einige Repositorys oder Komponenten können Open-Source-Software Dritter unter anderen Lizenzen enthalten. Einzelheiten finden Sie in `LICENSE`, `NOTICE` und verwandten Dateien des jeweiligen Repositorys.
 

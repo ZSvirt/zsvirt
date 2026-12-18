@@ -87,7 +87,7 @@ Filenames and link targets must point at the same file in every language.
 
 | Term |
 |---|
-| `README.md` · `README_zh.md` · and the other `README.<language>.md` files |
+| `README.md` · `i18n/README_zh.md` · and the other `i18n/README.<language>.md` files |
 | `CONTRIBUTING.md` · `GOVERNANCE.md` · `SECURITY.md` · `LICENSE` · `NOTICE` |
 
 ### Badge images

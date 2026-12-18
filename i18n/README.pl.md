@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ Architektura oprogramowania stawia na asynchroniczność, bezstanowość, rozsze
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="Architektura ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@ Porównanie Proxmox VE, VMware vSphere i ZSvirt
 
 ZSvirt stosuje lekki model zarządzania open source określający utrzymanie projektu, podejmowanie decyzji i współpracę autorów zmian.
 
-Dokument [GOVERNANCE.md](GOVERNANCE.md) opisuje role, obowiązki opiekunów, procesy decyzyjne, zarządzanie wydaniami i współpracę społeczności.
+Dokument [GOVERNANCE.md](../GOVERNANCE.md) opisuje role, obowiązki opiekunów, procesy decyzyjne, zarządzanie wydaniami i współpracę społeczności.
 
 Wraz z rozwojem społeczności model może objąć dedykowanych opiekunów, grupy robocze i bardziej formalne procedury.
 
@@ -270,17 +270,17 @@ Aktywni uczestnicy mogą zostać wyróżnieni w podziękowaniach, informacjach o
 
 Przed rozpoczęciem przeczytaj:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Bezpieczeństwo
 
-Procedura zgłaszania luk bezpieczeństwa jest opisana w [SECURITY.md](SECURITY.md).
+Procedura zgłaszania luk bezpieczeństwa jest opisana w [SECURITY.md](../SECURITY.md).
 
 Nie zgłaszaj luk bezpieczeństwa przez publiczne GitHub Issues ani Discussions.
 
 ## Licencja
 
-ZSvirt jest udostępniany na licencji [GNU General Public License v3.0](LICENSE).
+ZSvirt jest udostępniany na licencji [GNU General Public License v3.0](../LICENSE).
 
 Niektóre repozytoria lub komponenty mogą zawierać oprogramowanie open source innych autorów na odmiennych licencjach. Szczegóły znajdziesz w plikach `LICENSE`, `NOTICE` i powiązanych plikach każdego repozytorium.
 

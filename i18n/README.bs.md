@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ Softverska arhitektura naglašava asinhronost, rad bez stanja, proširivost i au
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt arhitektura"
     width="100%"
   >
@@ -256,7 +256,7 @@ Poređenje Proxmox VE, VMware vSphere i ZSvirt
 
 ZSvirt slijedi lagan model upravljanja otvorenim kodom koji definiše održavanje projekta, donošenje odluka i saradnju učesnika.
 
-Dokument [GOVERNANCE.md](GOVERNANCE.md) opisuje projektne uloge, odgovornosti održavalaca, procese odlučivanja, upravljanje izdanjima i saradnju zajednice.
+Dokument [GOVERNANCE.md](../GOVERNANCE.md) opisuje projektne uloge, odgovornosti održavalaca, procese odlučivanja, upravljanje izdanjima i saradnju zajednice.
 
 Kako zajednica raste, model može uključiti namjenske održavaoce, radne grupe i formalnije procese.
 
@@ -270,17 +270,17 @@ Aktivni učesnici mogu dobiti priznanje kroz zahvale zajednice, napomene o izdan
 
 Prije doprinosa pročitajte:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Sigurnost
 
-Postupak prijavljivanja ranjivosti opisan je u [SECURITY.md](SECURITY.md).
+Postupak prijavljivanja ranjivosti opisan je u [SECURITY.md](../SECURITY.md).
 
 Nemojte prijavljivati sigurnosne ranjivosti kroz javne GitHub Issues ili Discussions.
 
 ## Licenca
 
-ZSvirt je licenciran pod [GNU General Public License v3.0](LICENSE).
+ZSvirt je licenciran pod [GNU General Public License v3.0](../LICENSE).
 
 Neki repozitoriji ili komponente mogu sadržavati softver otvorenog koda trećih strana pod drugim licencama. Detalje provjerite u datotekama `LICENSE`, `NOTICE` i povezanim datotekama svakog repozitorija.
 

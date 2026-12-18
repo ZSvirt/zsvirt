@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ Yazılım mimarisi asenkron çalışma, durumsuzluk, genişletilebilirlik ve oto
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt mimarisi"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE, VMware vSphere ve ZSvirt karşılaştırması
 
 ZSvirt, projenin bakımını, karar alma süreçlerini ve katkıda bulunanların iş birliğini tanımlayan hafif bir açık kaynak yönetişim modeliyle yönetilir.
 
-[GOVERNANCE.md](GOVERNANCE.md), proje rollerini, bakım sorumluluklarını, karar süreçlerini, sürüm yönetimini ve topluluk iş birliğini açıklar.
+[GOVERNANCE.md](../GOVERNANCE.md), proje rollerini, bakım sorumluluklarını, karar süreçlerini, sürüm yönetimini ve topluluk iş birliğini açıklar.
 
 Topluluk büyüdükçe model; özel bakım sorumluları, çalışma grupları ve daha resmî süreçler içerebilir.
 
@@ -270,17 +270,17 @@ Aktif katılımcılar; topluluk teşekkürleri, sürüm notları, katkıda bulun
 
 Katkıda bulunmadan önce okuyun:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Güvenlik
 
-Güvenlik açığı bildirim süreci [SECURITY.md](SECURITY.md) belgesinde açıklanır.
+Güvenlik açığı bildirim süreci [SECURITY.md](../SECURITY.md) belgesinde açıklanır.
 
 Güvenlik açıklarını herkese açık GitHub Issues veya Discussions üzerinden bildirmeyin.
 
 ## Lisans
 
-ZSvirt, [GNU General Public License v3.0](LICENSE) kapsamında lisanslanır.
+ZSvirt, [GNU General Public License v3.0](../LICENSE) kapsamında lisanslanır.
 
 Bazı depolar veya bileşenler farklı lisanslı üçüncü taraf açık kaynak yazılımlar içerebilir. Ayrıntılar için her deponun `LICENSE`, `NOTICE` ve ilgili dosyalarını inceleyin.
 

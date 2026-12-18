@@ -207,8 +207,8 @@ Documentation should be clear, accurate, and easy to follow.
 ### README Translations
 
 The English [README.md](README.md) is the source for translations. Translated
-READMEs live in the repository root as `README.<language>.md`, except Simplified
-Chinese, which keeps the existing [README_zh.md](README_zh.md). The language set,
+READMEs live in `i18n/` as `README.<language>.md`, except Simplified
+Chinese, which keeps the existing [README_zh.md](i18n/README_zh.md). The language set,
 language suffixes (apart from the existing Chinese filename), and selector order follow [OpenCode](https://github.com/anomalyco/opencode)
 (as checked on 2026-09-15): English plus `zh`, `zht`, `ko`, `de`, `es`, `fr`, `it`,
 `da`, `ja`, `pl`, `ru`, `bs`, `ar`, `no`, `br`, `th`, `tr`, `uk`, `bn`, `gr`, and `vi`.

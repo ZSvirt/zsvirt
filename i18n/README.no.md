@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ Programvarearkitekturen vektlegger asynkronitet, tilstandsløshet, utvidbarhet o
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt arkitektur"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE sammenlignet med VMware vSphere og ZSvirt
 
 ZSvirt følger en lett styringsmodell for åpen kildekode som beskriver vedlikehold, beslutninger og samarbeid mellom bidragsytere.
 
-[GOVERNANCE.md](GOVERNANCE.md) beskriver prosjektroller, vedlikeholdernes ansvar, beslutningsprosesser, versjonshåndtering og samarbeid i fellesskapet.
+[GOVERNANCE.md](../GOVERNANCE.md) beskriver prosjektroller, vedlikeholdernes ansvar, beslutningsprosesser, versjonshåndtering og samarbeid i fellesskapet.
 
 Når fellesskapet vokser, kan modellen utvides med dedikerte vedlikeholdere, arbeidsgrupper og mer formelle prosesser.
 
@@ -270,17 +270,17 @@ Aktive bidragsytere kan anerkjennes gjennom takksigelser, versjonsnotater, bidra
 
 Les dette før du bidrar:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Sikkerhet
 
-Prosessen for å rapportere sårbarheter er beskrevet i [SECURITY.md](SECURITY.md).
+Prosessen for å rapportere sårbarheter er beskrevet i [SECURITY.md](../SECURITY.md).
 
 Ikke rapporter sikkerhetssårbarheter via offentlige GitHub Issues eller Discussions.
 
 ## Lisens
 
-ZSvirt er lisensiert under [GNU General Public License v3.0](LICENSE).
+ZSvirt er lisensiert under [GNU General Public License v3.0](../LICENSE).
 
 Enkelte kodelagre eller komponenter kan inneholde tredjepartsprogramvare med åpen kildekode under andre lisenser. Se `LICENSE`, `NOTICE` og tilhørende filer i hvert kodelager.
 

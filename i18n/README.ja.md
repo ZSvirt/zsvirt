@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ ZSvirt は、仮想化リソース管理、管理プレーン、拡張サービ�
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt アーキテクチャ"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE vs VMware vSphere vs ZSvirt
 
 ZSvirt は、プロジェクトの保守方法、意思決定の方法、コントリビューターの協働方法を定めた、簡潔なオープンソースガバナンスモデルに基づいて運営されています。
 
-[GOVERNANCE.md](GOVERNANCE.md) は、プロジェクト内の役割、メンテナーの責任、意思決定プロセス、リリース管理、コミュニティでの協働について学ぶための出発点です。
+[GOVERNANCE.md](../GOVERNANCE.md) は、プロジェクト内の役割、メンテナーの責任、意思決定プロセス、リリース管理、コミュニティでの協働について学ぶための出発点です。
 
 コミュニティの成長に伴い、ガバナンスモデルには専任メンテナー、ワーキンググループ、より正式なプロジェクトプロセスが加わる可能性があります。
 
@@ -270,17 +270,17 @@ ZSvirt は、プロジェクトの保守方法、意思決定の方法、コン�
 
 コントリビューションの前に、以下をお読みください。
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## セキュリティ
 
-脆弱性を報告するためのセキュリティプロセスについては、[SECURITY.md](SECURITY.md) を参照してください。
+脆弱性を報告するためのセキュリティプロセスについては、[SECURITY.md](../SECURITY.md) を参照してください。
 
 セキュリティ脆弱性を公開の GitHub Issues や Discussions で報告しないでください。
 
 ## ライセンス
 
-ZSvirt は [GNU General Public License v3.0](LICENSE) の下でライセンスされています。
+ZSvirt は [GNU General Public License v3.0](../LICENSE) の下でライセンスされています。
 
 一部のリポジトリまたはコンポーネントには、異なるライセンスのサードパーティ製オープンソースソフトウェアが含まれる場合があります。詳細については、各リポジトリの `LICENSE`、`NOTICE`、および関連ファイルを確認してください。
 

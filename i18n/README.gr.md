@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="Αρχιτεκτονική ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@
 
 Το ZSvirt ακολουθεί ένα απλό μοντέλο διακυβέρνησης ανοιχτού κώδικα που ορίζει τη συντήρηση, τη λήψη αποφάσεων και τη συνεργασία των συντελεστών.
 
-Το [GOVERNANCE.md](GOVERNANCE.md) περιγράφει ρόλους, ευθύνες συντηρητών, διαδικασίες αποφάσεων, διαχείριση εκδόσεων και συνεργασία κοινότητας.
+Το [GOVERNANCE.md](../GOVERNANCE.md) περιγράφει ρόλους, ευθύνες συντηρητών, διαδικασίες αποφάσεων, διαχείριση εκδόσεων και συνεργασία κοινότητας.
 
 Με την ανάπτυξη της κοινότητας, το μοντέλο μπορεί να περιλάβει αποκλειστικούς συντηρητές, ομάδες εργασίας και πιο επίσημες διαδικασίες.
 
@@ -270,17 +270,17 @@
 
 Πριν συνεισφέρετε, διαβάστε:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Ασφάλεια
 
-Η διαδικασία αναφοράς ευπαθειών περιγράφεται στο [SECURITY.md](SECURITY.md).
+Η διαδικασία αναφοράς ευπαθειών περιγράφεται στο [SECURITY.md](../SECURITY.md).
 
 Μην αναφέρετε ευπάθειες μέσω δημόσιων GitHub Issues ή Discussions.
 
 ## Άδεια χρήσης
 
-Το ZSvirt διατίθεται υπό την [GNU General Public License v3.0](LICENSE).
+Το ZSvirt διατίθεται υπό την [GNU General Public License v3.0](../LICENSE).
 
 Ορισμένα αποθετήρια ή στοιχεία μπορεί να περιέχουν λογισμικό ανοιχτού κώδικα τρίτων με άλλες άδειες. Δείτε τα `LICENSE`, `NOTICE` και τα σχετικά αρχεία κάθε αποθετηρίου.
 

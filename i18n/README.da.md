@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ På softwarearkitekturniveau lægger ZSvirt vægt på asynkronitet, tilstandslø
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt-arkitektur"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE sammenlignet med VMware vSphere og ZSvirt
 
 ZSvirt styres efter en enkel open source-styringsmodel, der definerer, hvordan projektet vedligeholdes, hvordan beslutninger træffes, og hvordan bidragydere samarbejder.
 
-Dokumentet [GOVERNANCE.md](GOVERNANCE.md) er udgangspunktet for at lære om projektroller, vedligeholdernes ansvar, beslutningsprocesser, udgivelsesstyring og samarbejde i fællesskabet.
+Dokumentet [GOVERNANCE.md](../GOVERNANCE.md) er udgangspunktet for at lære om projektroller, vedligeholdernes ansvar, beslutningsprocesser, udgivelsesstyring og samarbejde i fællesskabet.
 
 Efterhånden som fællesskabet vokser, kan styringsmodellen udvikle sig til at omfatte dedikerede vedligeholdere, arbejdsgrupper og mere formelle projektprocesser.
 
@@ -270,17 +270,17 @@ Vi kan anerkende aktive bidragydere gennem omtale i fællesskabet, udgivelsesnot
 
 Læs følgende, før du bidrager:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Sikkerhed
 
-Sikkerhedsprocessen for rapportering af sårbarheder er beskrevet i [SECURITY.md](SECURITY.md).
+Sikkerhedsprocessen for rapportering af sårbarheder er beskrevet i [SECURITY.md](../SECURITY.md).
 
 Rapportér ikke sikkerhedssårbarheder gennem offentlige GitHub Issues eller Discussions.
 
 ## Licens
 
-ZSvirt er licenseret under [GNU General Public License v3.0](LICENSE).
+ZSvirt er licenseret under [GNU General Public License v3.0](../LICENSE).
 
 Nogle repositories eller komponenter kan indeholde open source-software fra tredjeparter under andre licenser. Se `LICENSE`, `NOTICE` og relaterede filer i hvert repository for detaljer.
 

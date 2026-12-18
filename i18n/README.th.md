@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ ZSvirt ใช้สถาปัตยกรรมแบบโมดูล คร
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="สถาปัตยกรรม ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@ ZSvirt ใช้เอนจินระดับองค์กรเดีย�
 
 ZSvirt ใช้รูปแบบการกำกับดูแลโอเพนซอร์สที่เรียบง่าย เพื่อกำหนดการบำรุงรักษาโครงการ การตัดสินใจ และการทำงานร่วมกันของผู้มีส่วนร่วม
 
-[GOVERNANCE.md](GOVERNANCE.md) อธิบายบทบาทในโครงการ หน้าที่ของผู้ดูแล กระบวนการตัดสินใจ การจัดการรุ่นเผยแพร่ และการทำงานร่วมกันของชุมชน
+[GOVERNANCE.md](../GOVERNANCE.md) อธิบายบทบาทในโครงการ หน้าที่ของผู้ดูแล กระบวนการตัดสินใจ การจัดการรุ่นเผยแพร่ และการทำงานร่วมกันของชุมชน
 
 เมื่อชุมชนเติบโต รูปแบบนี้อาจเพิ่มผู้ดูแลเฉพาะด้าน คณะทำงาน และกระบวนการที่เป็นทางการมากขึ้น
 
@@ -270,17 +270,17 @@ ZSvirt ใช้รูปแบบการกำกับดูแลโอเ�
 
 ก่อนมีส่วนร่วม โปรดอ่าน:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## ความปลอดภัย
 
-ขั้นตอนรายงานช่องโหว่อธิบายไว้ใน [SECURITY.md](SECURITY.md)
+ขั้นตอนรายงานช่องโหว่อธิบายไว้ใน [SECURITY.md](../SECURITY.md)
 
 โปรดอย่ารายงานช่องโหว่ด้านความปลอดภัยผ่าน GitHub Issues หรือ Discussions สาธารณะ
 
 ## สัญญาอนุญาต
 
-ZSvirt เผยแพร่ภายใต้ [GNU General Public License v3.0](LICENSE)
+ZSvirt เผยแพร่ภายใต้ [GNU General Public License v3.0](../LICENSE)
 
 บางคลังโค้ดหรือส่วนประกอบอาจมีซอฟต์แวร์โอเพนซอร์สของบุคคลที่สามภายใต้สัญญาอนุญาตอื่น โปรดดู `LICENSE`, `NOTICE` และไฟล์ที่เกี่ยวข้องในแต่ละคลัง
 

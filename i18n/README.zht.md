@@ -61,7 +61,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <strong>繁體中文</strong> |
     <a href="./README.ko.md">한국어</a> |
@@ -188,7 +188,7 @@ ZSvirt 採用模組化架構，圍繞虛擬化資源管理、管理平面、擴�
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt 系統架構"
     width="100%"
   >
@@ -261,7 +261,7 @@ Proxmox VE、VMware vSphere 與 ZSvirt 比較
 
 ZSvirt 採用輕量的開源治理模式，明確定義專案的維護方式、決策流程，以及貢獻者的協作方式。
 
-如需瞭解專案角色、維護者職責、決策流程、版本發布管理及社群協作方式，請先閱讀 [GOVERNANCE.md](GOVERNANCE.md)。
+如需瞭解專案角色、維護者職責、決策流程、版本發布管理及社群協作方式，請先閱讀 [GOVERNANCE.md](../GOVERNANCE.md)。
 
 隨著社群持續成長，ZSvirt 的治理模式可能逐步納入專責維護者、工作小組及更正式的專案流程。
 
@@ -275,17 +275,17 @@ ZSvirt 採用輕量的開源治理模式，明確定義專案的維護方式、�
 
 參與貢獻前，請先閱讀：
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## 安全性
 
-安全漏洞回報流程請參閱 [SECURITY.md](SECURITY.md)。
+安全漏洞回報流程請參閱 [SECURITY.md](../SECURITY.md)。
 
 請勿透過公開的 GitHub Issues 或 Discussions 回報安全漏洞。
 
 ## 開源授權條款
 
-ZSvirt 採用 [GNU General Public License v3.0](LICENSE) 授權條款發布。
+ZSvirt 採用 [GNU General Public License v3.0](../LICENSE) 授權條款發布。
 
 部分程式碼儲存庫或元件可能包含採用其他授權條款的第三方開源軟體。詳情請查閱各儲存庫中的 `LICENSE`、`NOTICE` 及相關檔案。
 

@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ ZSvirt-এর মডিউলার স্থাপত্যে ভার্চ�
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="ZSvirt স্থাপত্য"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE, VMware vSphere ও ZSvirt-এর তুলনা
 
 ZSvirt একটি সরল ওপেন সোর্স পরিচালন মডেল অনুসরণ করে, যা প্রকল্প রক্ষণাবেক্ষণ, সিদ্ধান্ত গ্রহণ ও অবদানকারীদের সহযোগিতা নির্ধারণ করে।
 
-[GOVERNANCE.md](GOVERNANCE.md)-এ প্রকল্পের ভূমিকা, রক্ষণাবেক্ষণকারীদের দায়িত্ব, সিদ্ধান্ত প্রক্রিয়া, সংস্করণ ব্যবস্থাপনা ও কমিউনিটির সহযোগিতা বর্ণিত আছে।
+[GOVERNANCE.md](../GOVERNANCE.md)-এ প্রকল্পের ভূমিকা, রক্ষণাবেক্ষণকারীদের দায়িত্ব, সিদ্ধান্ত প্রক্রিয়া, সংস্করণ ব্যবস্থাপনা ও কমিউনিটির সহযোগিতা বর্ণিত আছে।
 
 কমিউনিটি বাড়লে এই মডেলে নির্দিষ্ট রক্ষণাবেক্ষণকারী, কর্মদল ও আরও আনুষ্ঠানিক প্রক্রিয়া যুক্ত হতে পারে।
 
@@ -270,17 +270,17 @@ ZSvirt একটি সরল ওপেন সোর্স পরিচালন
 
 অবদান রাখার আগে পড়ুন:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## নিরাপত্তা
 
-নিরাপত্তা দুর্বলতা জানানোর প্রক্রিয়া [SECURITY.md](SECURITY.md)-এ বর্ণিত আছে।
+নিরাপত্তা দুর্বলতা জানানোর প্রক্রিয়া [SECURITY.md](../SECURITY.md)-এ বর্ণিত আছে।
 
 প্রকাশ্য GitHub Issues বা Discussions-এর মাধ্যমে নিরাপত্তা দুর্বলতা জানাবেন না।
 
 ## লাইসেন্স
 
-ZSvirt [GNU General Public License v3.0](LICENSE)-এর অধীনে প্রকাশিত।
+ZSvirt [GNU General Public License v3.0](../LICENSE)-এর অধীনে প্রকাশিত।
 
 কিছু রিপোজিটরি বা উপাদানে অন্য লাইসেন্সের তৃতীয় পক্ষের ওপেন সোর্স সফটওয়্যার থাকতে পারে। বিস্তারিত জানতে প্রতিটি রিপোজিটরির `LICENSE`, `NOTICE` ও সংশ্লিষ্ট ফাইল দেখুন।
 

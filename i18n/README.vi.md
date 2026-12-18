@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ Kiến trúc phần mềm chú trọng tính bất đồng bộ, không trạng 
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="Kiến trúc ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@ So sánh Proxmox VE, VMware vSphere và ZSvirt
 
 ZSvirt áp dụng mô hình quản trị mã nguồn mở gọn nhẹ, xác định cách bảo trì dự án, ra quyết định và cộng tác giữa những người đóng góp.
 
-[GOVERNANCE.md](GOVERNANCE.md) giới thiệu vai trò trong dự án, trách nhiệm của người bảo trì, quy trình ra quyết định, quản lý phiên bản và cộng tác cộng đồng.
+[GOVERNANCE.md](../GOVERNANCE.md) giới thiệu vai trò trong dự án, trách nhiệm của người bảo trì, quy trình ra quyết định, quản lý phiên bản và cộng tác cộng đồng.
 
 Khi cộng đồng phát triển, mô hình có thể bổ sung người bảo trì chuyên trách, nhóm công tác và quy trình chính thức hơn.
 
@@ -270,17 +270,17 @@ Người đóng góp tích cực có thể được ghi nhận qua lời cảm �
 
 Trước khi đóng góp, hãy đọc:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Bảo mật
 
-Quy trình báo cáo lỗ hổng được mô tả trong [SECURITY.md](SECURITY.md).
+Quy trình báo cáo lỗ hổng được mô tả trong [SECURITY.md](../SECURITY.md).
 
 Không báo cáo lỗ hổng bảo mật qua GitHub Issues hoặc Discussions công khai.
 
 ## Giấy phép
 
-ZSvirt được cấp phép theo [GNU General Public License v3.0](LICENSE).
+ZSvirt được cấp phép theo [GNU General Public License v3.0](../LICENSE).
 
 Một số kho mã hoặc thành phần có thể chứa phần mềm mã nguồn mở của bên thứ ba theo giấy phép khác. Xem `LICENSE`, `NOTICE` và các tệp liên quan trong từng kho mã để biết chi tiết.
 

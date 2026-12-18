@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ L’architettura software privilegia asincronia, assenza di stato, estensibilit�
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="Architettura ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE a confronto con VMware vSphere e ZSvirt
 
 ZSvirt segue un modello leggero di governance open source che definisce manutenzione del progetto, decisioni e collaborazione tra contributori.
 
-[GOVERNANCE.md](GOVERNANCE.md) presenta ruoli, responsabilità dei manutentori, processi decisionali, gestione delle versioni e collaborazione nella comunità.
+[GOVERNANCE.md](../GOVERNANCE.md) presenta ruoli, responsabilità dei manutentori, processi decisionali, gestione delle versioni e collaborazione nella comunità.
 
 Con la crescita della comunità, il modello potrà includere manutentori dedicati, gruppi di lavoro e processi più formali.
 
@@ -270,17 +270,17 @@ I contributori attivi potranno ricevere riconoscimenti nei ringraziamenti, nelle
 
 Prima di contribuire, leggi:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Sicurezza
 
-La procedura per segnalare vulnerabilità è descritta in [SECURITY.md](SECURITY.md).
+La procedura per segnalare vulnerabilità è descritta in [SECURITY.md](../SECURITY.md).
 
 Non segnalare vulnerabilità attraverso GitHub Issues o Discussions pubbliche.
 
 ## Licenza
 
-ZSvirt è distribuito con licenza [GNU General Public License v3.0](LICENSE).
+ZSvirt è distribuito con licenza [GNU General Public License v3.0](../LICENSE).
 
 Alcuni repository o componenti possono includere software open source di terze parti con licenze diverse. Consulta `LICENSE`, `NOTICE` e i file correlati in ciascun repository.
 

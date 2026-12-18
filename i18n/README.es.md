@@ -59,7 +59,7 @@
   </p>
 
   <p align="center" dir="ltr">
-    <a href="./README.md">English</a> |
+    <a href="../README.md">English</a> |
     <a href="./README_zh.md">简体中文</a> |
     <a href="./README.zht.md">繁體中文</a> |
     <a href="./README.ko.md">한국어</a> |
@@ -185,7 +185,7 @@ La arquitectura de software prioriza la asincronía, la ausencia de estado, la e
 
 <p align="center">
   <img
-    src="./assets/zsvirt-architecture.svg"
+    src="../assets/zsvirt-architecture.svg"
     alt="Arquitectura de ZSvirt"
     width="100%"
   >
@@ -256,7 +256,7 @@ Proxmox VE frente a VMware vSphere y ZSvirt
 
 ZSvirt sigue un modelo ligero de gobernanza de código abierto que define el mantenimiento del proyecto, la toma de decisiones y la colaboración entre participantes.
 
-[GOVERNANCE.md](GOVERNANCE.md) describe los roles del proyecto, las responsabilidades de sus mantenedores, los procesos de decisión, la gestión de versiones y la colaboración comunitaria.
+[GOVERNANCE.md](../GOVERNANCE.md) describe los roles del proyecto, las responsabilidades de sus mantenedores, los procesos de decisión, la gestión de versiones y la colaboración comunitaria.
 
 A medida que crezca la comunidad, el modelo podrá incorporar mantenedores dedicados, grupos de trabajo y procesos más formales.
 
@@ -270,17 +270,17 @@ Los participantes activos podrán recibir reconocimiento en agradecimientos, not
 
 Antes de contribuir, lee:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
 
 ## Seguridad
 
-El procedimiento para comunicar vulnerabilidades se describe en [SECURITY.md](SECURITY.md).
+El procedimiento para comunicar vulnerabilidades se describe en [SECURITY.md](../SECURITY.md).
 
 No comuniques vulnerabilidades mediante GitHub Issues o Discussions públicos.
 
 ## Licencia
 
-ZSvirt se distribuye bajo la [GNU General Public License v3.0](LICENSE).
+ZSvirt se distribuye bajo la [GNU General Public License v3.0](../LICENSE).
 
 Algunos repositorios o componentes pueden incluir software de código abierto de terceros bajo otras licencias. Consulta `LICENSE`, `NOTICE` y los archivos relacionados de cada repositorio.
 

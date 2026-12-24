@@ -56,6 +56,12 @@
         alt="İndir"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/S%C3%BCr%C3%BCm%20notlar%C4%B1-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="ZSvirt 1.2.0 sürüm notları"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

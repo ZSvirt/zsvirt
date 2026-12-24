@@ -56,6 +56,12 @@
         alt="Завантаження"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%BC%D1%96%D1%82%D0%BA%D0%B8%20%D0%B4%D0%BE%20%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%83-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="Примітки до випуску ZSvirt 1.2.0"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

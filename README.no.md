@@ -56,6 +56,12 @@
         alt="Nedlasting"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/Versjonsmerknader-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="Versjonsmerknader for ZSvirt 1.2.0"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

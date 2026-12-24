@@ -56,6 +56,12 @@
         alt="Tải xuống"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/Ghi%20ch%C3%BA%20ph%C3%A1t%20h%C3%A0nh-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="Ghi chú phát hành ZSvirt 1.2.0"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

@@ -56,6 +56,12 @@
         alt="تنزيل"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="ملاحظات إصدار ZSvirt 1.2.0"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

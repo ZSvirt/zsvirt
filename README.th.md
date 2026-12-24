@@ -56,6 +56,12 @@
         alt="ดาวน์โหลด"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B6%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="บันทึกประจำรุ่น ZSvirt 1.2.0"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

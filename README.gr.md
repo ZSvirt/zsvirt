@@ -56,6 +56,12 @@
         alt="Λήψη"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/%CE%A3%CE%B7%CE%BC%CE%B5%CE%B9%CF%8E%CF%83%CE%B5%CE%B9%CF%82%20%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7%CF%82-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="Σημειώσεις έκδοσης του ZSvirt 1.2.0"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

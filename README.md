@@ -55,6 +55,12 @@
         alt="Download"
       >
     </a>
+    <a href="https://docs.zsvirt.io/en/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/Release_Notes-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="ZSvirt 1.2.0 Release Notes"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">

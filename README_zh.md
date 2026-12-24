@@ -58,6 +58,12 @@
         alt="下载中心"
       >
     </a>
+    <a href="https://docs.zsvirt.io/docs/user-guide/release-notes/1-2-0">
+      <img
+        src="https://img.shields.io/badge/发布说明-v1.2.0-0D9488?style=flat-square&logo=github&logoColor=white"
+        alt="ZSvirt 1.2.0 发布说明"
+      >
+    </a>
   </p>
 
   <p align="center" dir="ltr">
